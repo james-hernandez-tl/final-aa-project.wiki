@@ -1,5 +1,6 @@
 # Database Schema
 
+![db](https://media.discordapp.net/attachments/934145502252003410/1128401394706165810/Screen_Shot_2023-07-11_at_2.30.59_PM.png?width=1882&height=1068)
 ## Users
 > GET /api/users/ 
 * Returns the information for all users
