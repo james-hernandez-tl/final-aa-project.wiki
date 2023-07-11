@@ -60,4 +60,17 @@ So that I can easily log out to keep my information secure.
       * you will be able to change the name , and change question answer pairs for the sets 
 ## Delete a Set.
 * after deleting a set you will be redirected to /sets
- 
+
+## Viewing Folders
+* when signed in the nav bar will have a folders link that will redirect you to /folders
+      * in /folders:
+            * you will be able to see all the folders youve created along with buttons to create a folder
+            * every folder will have an delete folder button which will open a modal to make sure you want to delete
+    
+      * in /folders/:folderId
+            * you will set a list of all the sets in that folder , for the sets that belong to you, you will be see the ellipes to edit and delete
+            * you will be able to click any of these sets to redirect you to /sets/:setId
+
+## create a folder 
+* there will be able create folder button in the nav bar , clicking it will pop up a modal to give a name for the folder and have a create folder button
+* after creating the folder the modal will disappear  
