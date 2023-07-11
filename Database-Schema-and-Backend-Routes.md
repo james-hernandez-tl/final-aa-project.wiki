@@ -1,4 +1,5 @@
 # Database Schema
+
 ## Users
 > GET /api/users/ 
 * Returns the information for all users
