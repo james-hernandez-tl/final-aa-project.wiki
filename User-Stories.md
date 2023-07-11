@@ -50,26 +50,26 @@ So that I can easily log out to keep my information secure.
 
 ## Create Set
 * As a logged in and on /sets/new you will be shown a form to create your own set:
-       * the set will need a name
-       * you will be able to make cards with a question and a answer pair
-       * at the end of the form you will have the option to put mark the set as a draft or as complete, when on "draft" no one else will be able to see your set, but if "complete" is selected your set will be able to shown when someone searches for it or on the home page. You will need a name for set to click either button and both buttons will redirect you to /sets 
+    * the set will need a name
+    * you will be able to make cards with a question and a answer pair
+    * at the end of the form you will have the option to put mark the set as a draft or as complete, when on "draft" no one else will be able to see your set, but if "complete" is selected your set will be able to shown when someone searches for it or on the home page. You will need a name for set to click either button and both buttons will redirect you to /sets 
 
 ## Edit a Set
 * after clicking edit a set anywhere on the app you will be redirected to /sets/new/:setId
-      * you will see the form to create a set but filled out your data
-      * you will be able to change the name , and change question answer pairs for the sets 
+    * you will see the form to create a set but filled out your data
+    * you will be able to change the name , and change question answer pairs for the sets 
 ## Delete a Set.
 * after deleting a set you will be redirected to /sets
 
 ## Viewing Folders
-* when signed in the nav bar will have a folders link that will redirect you to /folders
-      * in /folders:
-            * you will be able to see all the folders youve created along with buttons to create a folder
-            * every folder will have an delete folder button which will open a modal to make sure you want to delete
-    
-      * in /folders/:folderId
-            * you will set a list of all the sets in that folder , for the sets that belong to you, you will be see the ellipes to edit and delete
-            * you will be able to click any of these sets to redirect you to /sets/:setId
+* when signed in the nav bar will have a folders link that will redirect you to /folders:
+    * in /folders:
+         * you will be able to see all the folders you've created along with buttons to create a folder
+         * every folder will have an delete folder button which will open a modal to make sure you want to delete
+    * when in /folders/:folderId:
+         * you will set a list of all the sets in that folder , for the sets that belong to you, you will be see the ellipse to edit and 
+         delete
+         * you will be able to click any of these sets to redirect you to /sets/:setId
 
 ## create a folder 
 * there will be able create folder button in the nav bar , clicking it will pop up a modal to give a name for the folder and have a create folder button
