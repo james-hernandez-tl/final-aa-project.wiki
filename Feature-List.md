@@ -20,14 +20,15 @@
 ### **4. Folders**
 * Logged in users can create folders.
 * Logged in users can edit and delete folders (names, content).
-* All users can view other users' folders.
-
-## Future Features
+* Users can only see their own folders.
 
 ***
-### **5. Groups**
-* Logged in users can create and delete groups.
-* Logged in users can send invitations to other users to join a group.
+### **4. Search**
+* Users can use the Nav bar to search for public Sets.
+* Users can filter their sets by name/description.
+* Users can filter their folders by name/description.
+
+## Future Features
 
 ***
 ### **6. Following**
@@ -40,23 +41,13 @@
 * Logged in users can view their profiles and add and delete information to/from their profile.
 
 ***
-### **8. Private Sets and Folders**
-* Logged in users have the option to create sets and publish them privately.
-* Logged in users have the option to create folders and publish them privately.
-
-***
 ### **9. AWS Implementation**
 * When creating a card in a set, logged in users can upload image files of approved file extensions.
 
 ***
 ### **10. Achievements**
-* Logged in users can complete achievements and recieve virtual badges upon completion.
+* Logged in users can complete achievements and receive virtual badges upon completion.
 * Logged in users can view other users' achievements by interacting with their profile.
-
-## **Bonus Features**
-***
-### **11. Search**
-* Logged in users can search other users' sets and folders and view/use them.
 
 
 
